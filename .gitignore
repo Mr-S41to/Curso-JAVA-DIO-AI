@@ -1,0 +1,9 @@
+# Eclipse
+.metadata/
+bin/
+*.class
+.vscode/
+.idea/
+*.log
+Materiais/*.zip
+Materiais/*.msi
